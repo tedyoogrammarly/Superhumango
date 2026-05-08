@@ -334,9 +334,8 @@
       <a href="#feedback" class="hover:text-heart-600 transition">Feedback</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="#" class="hidden sm:inline-flex text-sm font-semibold text-heart-600/80 hover:text-heart-600 transition px-3 py-2">Sign in</a>
-      <a href="#feedback" class="btn-primary text-sm">
-        Join the community
+      <a href="https://superhuman.com/auth/signup?screen_hint=signup" target="_blank" rel="noopener" class="btn-primary text-sm">
+        Get Superhuman
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
       </a>
     </div>
@@ -351,47 +350,48 @@
 
   <div class="relative max-w-[1240px] mx-auto px-6 lg:px-10">
 
-    <div class="text-center max-w-[940px] mx-auto">
-      <h1 class="display text-[64px] md:text-[88px] lg:text-[108px] text-heart-600 rise delay-1">
-        Superhuman Go.<br/>
-        <em class="italic font-medium text-heart-400">Always with you. Already on it.</em>
-      </h1>
-      <p class="mt-7 max-w-[640px] mx-auto text-[19px] leading-[1.55] text-heart-500 rise delay-2">
-        Go Academy is the partner community where playbooks, live demos, and field-tested resources land first. Built for the people taking Superhuman to market — together.
-      </p>
+    <div class="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-14 items-center">
+      <div class="text-center lg:text-left max-w-[640px] mx-auto lg:mx-0">
+        <h1 class="display text-[52px] md:text-[68px] lg:text-[80px] xl:text-[88px] text-heart-600 rise delay-1">
+          Superhuman Go.<br/>
+          <em class="italic font-medium text-heart-400">Always with you. Already on it.</em>
+        </h1>
+        <p class="mt-6 max-w-[520px] mx-auto lg:mx-0 text-[18px] leading-[1.55] text-heart-500 rise delay-2">
+          Go Academy is the partner community where playbooks, live demos, and field-tested resources land first. Built for the people taking Superhuman to market — together.
+        </p>
 
-      <div class="mt-9 flex flex-wrap justify-center items-center gap-3 rise delay-3">
-        <a href="#playbooks" class="btn-primary">
-          Browse playbooks
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-        </a>
-        <a href="#demos" class="btn-ghost">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          Watch a demo
-        </a>
+        <div class="mt-8 flex flex-wrap justify-center lg:justify-start items-center gap-3 rise delay-3">
+          <a href="#playbooks" class="btn-primary">
+            Browse playbooks
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#demos" class="btn-ghost">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Watch a demo
+          </a>
+        </div>
+        <div class="mt-6 hidden lg:flex items-center gap-2 text-sm text-heart-500/80 rise delay-3">
+          <span class="flex -space-x-2">
+            <span class="w-7 h-7 rounded-full bg-mysteria-300 ring-2 ring-cloud-100"></span>
+            <span class="w-7 h-7 rounded-full bg-heart-200 ring-2 ring-cloud-100"></span>
+            <span class="w-7 h-7 rounded-full bg-mysteria-500 ring-2 ring-cloud-100"></span>
+            <span class="w-7 h-7 rounded-full bg-heart-600 ring-2 ring-cloud-100"></span>
+          </span>
+          <span class="font-medium">168 signed partners across 38 countries</span>
+        </div>
       </div>
-      <div class="mt-6 hidden lg:flex justify-center items-center gap-2 text-sm text-heart-500/80 rise delay-3">
-        <span class="flex -space-x-2">
-          <span class="w-7 h-7 rounded-full bg-mysteria-300 ring-2 ring-cloud-100"></span>
-          <span class="w-7 h-7 rounded-full bg-heart-200 ring-2 ring-cloud-100"></span>
-          <span class="w-7 h-7 rounded-full bg-mysteria-500 ring-2 ring-cloud-100"></span>
-          <span class="w-7 h-7 rounded-full bg-heart-600 ring-2 ring-cloud-100"></span>
-        </span>
-        <span class="font-medium">168 signed partners across 38 countries</span>
-      </div>
-    </div>
 
-    <!-- Hero product video (full content width for clarity) -->
-    <div class="mt-16 lg:mt-20 rise delay-4">
-      <div class="relative max-w-[1180px] mx-auto">
-        <div class="absolute -inset-6 rounded-[40px] bg-gradient-to-br from-mysteria-300/60 to-mysteria-500/20 blur-2xl opacity-60" aria-hidden="true"></div>
-        <div class="relative rounded-[28px] overflow-hidden bg-mysteria-300 border border-heart-600/10 shadow-[0_1px_0_rgba(66,29,36,0.04),0_40px_80px_-30px_rgba(66,29,36,0.45)]">
-          <video
-            src="Media/Superhuman_Go_UI_Animation_Header_2x_1.mp4"
-            autoplay loop muted playsinline preload="auto"
-            class="block w-full h-auto"
-            aria-label="Superhuman Go product animation"
-          ></video>
+      <!-- Hero product image (right column) -->
+      <div class="rise delay-4">
+        <div class="relative max-w-[520px] mx-auto lg:max-w-none lg:ml-auto">
+          <div class="absolute -inset-5 rounded-[34px] bg-gradient-to-br from-mysteria-300/60 to-mysteria-500/20 blur-2xl opacity-60" aria-hidden="true"></div>
+          <div class="relative rounded-[22px] overflow-hidden bg-mysteria-300 border border-heart-600/10 shadow-[0_1px_0_rgba(66,29,36,0.04),0_30px_60px_-25px_rgba(66,29,36,0.40)]">
+            <img
+              src="Media/SlackSchedule.avif"
+              alt="Superhuman Go scheduling a meeting from Slack"
+              class="block w-full h-auto"
+            />
+          </div>
         </div>
       </div>
     </div>
@@ -544,16 +544,16 @@
       </a>
 
       <!-- Card 4 -->
-      <a href="#feedback" class="card-base pillar-card p-6 pb-7 group">
+      <a href="#certification" class="card-base pillar-card p-6 pb-7 group">
         <span class="pill-bg" style="background: radial-gradient(circle, #B0A7F8, transparent 70%);"></span>
         <div class="relative">
           <div class="w-11 h-11 rounded-xl bg-mysteria-300 border border-mysteria-500/30 flex items-center justify-center text-heart-600">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg>
           </div>
-          <h3 class="font-serif text-[26px] mt-5 text-heart-600 -tracking-[0.02em] leading-tight">Feedback</h3>
-          <p class="mt-2 text-[14px] text-heart-500/85 leading-relaxed">Tell us what's missing, what's confusing, what's working. We ship 94% of partner feedback back into the program.</p>
+          <h3 class="font-serif text-[26px] mt-5 text-heart-600 -tracking-[0.02em] leading-tight">Certification</h3>
+          <p class="mt-2 text-[14px] text-heart-500/85 leading-relaxed">Two certification tracks in Sana — one for Implementation, one for Selling — so every partner ramps with confidence.</p>
           <div class="mt-6 flex items-center justify-between">
-            <span class="text-[12px] font-semibold text-heart-500/70">Open channel</span>
+            <span class="text-[12px] font-semibold text-heart-500/70">2 courses</span>
             <span class="w-8 h-8 rounded-full bg-cloud-200 group-hover:bg-heart-600 transition flex items-center justify-center text-heart-600 group-hover:text-cloud-100">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </span>
@@ -795,39 +795,6 @@
   </div>
 </section>
 
-<!-- ============== ARCHITECTURE ============== -->
-<section id="architecture" class="relative py-24 lg:py-32 bg-cloud-100 border-t border-heart-600/10 overflow-hidden">
-  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-    <div class="absolute -top-32 left-[-10%] w-[480px] h-[480px] rounded-full bg-mysteria-300/30 blur-[120px]"></div>
-    <div class="absolute -bottom-40 right-[-8%] w-[420px] h-[420px] rounded-full bg-heart-200/40 blur-[120px]"></div>
-  </div>
-
-  <div class="relative max-w-[1240px] mx-auto px-6 lg:px-10 text-center">
-    <span class="eyebrow text-mysteria-500">Under the hood</span>
-    <h2 class="display mt-3 text-[42px] md:text-[58px] text-heart-600">
-      How Superhuman Go<br/>
-      <em class="italic font-medium text-heart-400">fits together.</em>
-    </h2>
-    <p class="mt-6 max-w-[620px] mx-auto text-[16px] leading-relaxed text-heart-500/85">
-      A single agent platform that orchestrates email, calendar, docs, and the apps your team already uses — so partners can position the why and the how with confidence.
-    </p>
-
-    <div class="mt-14 relative max-w-[1080px] mx-auto">
-      <div class="absolute -inset-4 rounded-[32px] bg-gradient-to-br from-mysteria-300/40 via-mysteria-100/0 to-heart-200/30 blur-2xl opacity-70" aria-hidden="true"></div>
-      <div class="relative rounded-[24px] overflow-hidden bg-cloud-50 border border-heart-600/10 shadow-[0_1px_0_rgba(66,29,36,0.04),0_40px_70px_-30px_rgba(66,29,36,0.30)] p-6 md:p-10">
-        <img src="Media/Architecture.avif" alt="Superhuman Go platform architecture diagram" class="block w-full h-auto" />
-      </div>
-    </div>
-
-    <div class="mt-10 flex flex-wrap justify-center gap-3">
-      <a href="https://docs.superhuman.com/d/Superhuman-Go-Agent-Platform_dj1nI85OEhD/Superhuman-Go-Agent-Platform_sun05FZ7#_luIhBLku" target="_blank" rel="noopener" class="btn-ghost text-sm">
-        Read the Agent Platform docs
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-      </a>
-    </div>
-  </div>
-</section>
-
 <!-- ============== RESOURCES STRIP ============== -->
 <section id="resources" class="relative py-24 lg:py-28 bg-heart-600 text-cloud-100 overflow-hidden wine-grain">
   <div class="absolute -bottom-32 -left-20 w-[500px] h-[500px] rounded-full bg-mysteria-500/20 blur-[120px]"></div>
@@ -911,21 +878,35 @@
   </div>
 </section>
 
-<!-- ============== TESTIMONIAL ============== -->
-<section class="relative py-24 lg:py-28">
-  <div class="max-w-[1100px] mx-auto px-6 lg:px-10 text-center">
-    <svg width="36" height="28" viewBox="0 0 36 28" class="mx-auto mb-6" fill="none">
-      <path d="M0 28V18C0 12.5 1.4 8.2 4.2 5C7 1.8 11 0 16.2 0V6.6C13.6 6.6 11.6 7.4 10.2 9C8.8 10.6 8.1 12.6 8.1 15H14V28H0ZM22 28V18C22 12.5 23.4 8.2 26.2 5C29 1.8 33 0 38.2 0V6.6C35.6 6.6 33.6 7.4 32.2 9C30.8 10.6 30.1 12.6 30.1 15H36V28H22Z" fill="#D6D3FE"/>
-    </svg>
-    <p class="font-serif text-[28px] md:text-[40px] leading-[1.18] -tracking-[0.02em] text-heart-600 max-w-[940px] mx-auto">
-      Go Academy is the only partner program where I get the answer faster than I get the question. <em class="italic font-medium text-heart-400">It's the difference between selling Superhuman and being one.</em>
+<!-- ============== ARCHITECTURE ============== -->
+<section id="architecture" class="relative py-24 lg:py-32 bg-cloud-100 border-t border-heart-600/10 overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+    <div class="absolute -top-32 left-[-10%] w-[480px] h-[480px] rounded-full bg-mysteria-300/30 blur-[120px]"></div>
+    <div class="absolute -bottom-40 right-[-8%] w-[420px] h-[420px] rounded-full bg-heart-200/40 blur-[120px]"></div>
+  </div>
+
+  <div class="relative max-w-[1240px] mx-auto px-6 lg:px-10 text-center">
+    <span class="eyebrow text-mysteria-500">Under the hood</span>
+    <h2 class="display mt-3 text-[42px] md:text-[58px] text-heart-600">
+      How Superhuman Go<br/>
+      <em class="italic font-medium text-heart-400">fits together.</em>
+    </h2>
+    <p class="mt-6 max-w-[620px] mx-auto text-[16px] leading-relaxed text-heart-500/85">
+      A single agent platform that orchestrates email, calendar, docs, and the apps your team already uses — so partners can position the why and the how with confidence.
     </p>
-    <div class="mt-9 flex items-center justify-center gap-3">
-      <span class="w-11 h-11 rounded-full bg-heart-600 ring-2 ring-mysteria-300 flex items-center justify-center text-[12px] font-bold text-cloud-100">SK</span>
-      <div class="text-left leading-tight">
-        <div class="text-[14px] font-semibold text-heart-600">Sana Khalil</div>
-        <div class="text-[12.5px] text-heart-500/75">VP Partnerships, Northwind</div>
+
+    <div class="mt-14 relative max-w-[1080px] mx-auto">
+      <div class="absolute -inset-4 rounded-[32px] bg-gradient-to-br from-mysteria-300/40 via-mysteria-100/0 to-heart-200/30 blur-2xl opacity-70" aria-hidden="true"></div>
+      <div class="relative rounded-[24px] overflow-hidden bg-cloud-50 border border-heart-600/10 shadow-[0_1px_0_rgba(66,29,36,0.04),0_40px_70px_-30px_rgba(66,29,36,0.30)] p-6 md:p-10">
+        <img src="Media/Architecture.avif" alt="Superhuman Go platform architecture diagram" class="block w-full h-auto" />
       </div>
+    </div>
+
+    <div class="mt-10 flex flex-wrap justify-center gap-3">
+      <a href="https://docs.superhuman.com/d/Superhuman-Go-Agent-Platform_dj1nI85OEhD/Superhuman-Go-Agent-Platform_sun05FZ7#_luIhBLku" target="_blank" rel="noopener" class="btn-ghost text-sm">
+        Read the Agent Platform docs
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
     </div>
   </div>
 </section>
