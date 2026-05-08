@@ -1,1 +1,5 @@
 node_modules/
+
+# Business data — do not publish
+Signed Partners per Region*.xlsx
+brand_assets/Signed Partners per Region*.xlsx
