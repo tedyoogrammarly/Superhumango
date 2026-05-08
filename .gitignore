@@ -1,4 +1,6 @@
 node_modules/
+.DS_Store
+temporary screenshots/
 
 # Business data — do not publish
 Signed Partners per Region*.xlsx
