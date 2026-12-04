@@ -1,0 +1,61 @@
+import { z } from "zod";
+
+const numericSeries = z.array(z.number().nullable());
+
+export const openMeteoSchema = z.object({
+  latitude: z.number(),
+  longitude: z.number(),
+  elevation: z.number().default(0),
+  timezone: z.string(),
+  utc_offset_seconds: z.number(),
+  current: z.object({
+    time: z.number(),
+    temperature_2m: z.number(),
+    apparent_temperature: z.number(),
+    relative_humidity_2m: z.number(),
+    precipitation: z.number(),
+    rain: z.number(),
+    snowfall: z.number(),
+    weather_code: z.number(),
+    cloud_cover: z.number(),
+    wind_speed_10m: z.number(),
+    wind_direction_10m: z.number(),
+    wind_gusts_10m: z.number(),
+    is_day: z.number(),
+  }),
+  hourly: z.object({
+    time: z.array(z.number()).min(1),
+    temperature_2m: numericSeries,
+    apparent_temperature: numericSeries,
+    relative_humidity_2m: numericSeries,
+    precipitation: numericSeries,
+    precipitation_probability: numericSeries,
+    rain: numericSeries,
+    snowfall: numericSeries,
+    cloud_cover: numericSeries,
+    cloud_cover_low: numericSeries,
+    cloud_cover_mid: numericSeries,
+    cloud_cover_high: numericSeries,
+    visibility: numericSeries,
+    wind_speed_10m: numericSeries,
+    wind_direction_10m: numericSeries,
+    wind_gusts_10m: numericSeries,
+    shortwave_radiation: numericSeries,
+    weather_code: numericSeries,
+    is_day: numericSeries,
+  }),
+  daily: z.object({
+    time: z.array(z.number()).min(1),
+    weather_code: numericSeries,
+    temperature_2m_max: numericSeries,
+    temperature_2m_min: numericSeries,
+    sunrise: numericSeries,
+    sunset: numericSeries,
+    precipitation_sum: numericSeries,
+    precipitation_probability_max: numericSeries,
+    wind_speed_10m_max: numericSeries,
+    wind_gusts_10m_max: numericSeries,
+  }),
+});
+
+export type OpenMeteoResponse = z.infer<typeof openMeteoSchema>;
